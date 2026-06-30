@@ -1,0 +1,470 @@
+<html>
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Gate Fabrication, Glass Work & Stainless Steel Handrailing in Pollachi | Siddhik Fabs</title>
+        <meta name="description" content="Siddhik Fabs offers gate fabrication, glass & mirror installation, stainless steel handrailing and roofing service in pollachi.Contact us today">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    
+
+/* HERO */
+.gallery-hero {
+  height: 250px;
+    background: linear-gradient(rgba(11,42,111,0.8), rgba(0,0,0,0.5)),
+              url('../Second/image/top\ image.png') center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+/* SECTION */
+.gallery-page {
+  padding: 80px 50px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+/* FILTER BUTTONS */
+.gallery-filter {
+  margin-bottom: 40px;
+}
+
+.gallery-filter button {
+  padding: 10px 20px;
+  border: none;
+  margin: 5px;
+  background: #eee;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.gallery-filter button:hover {
+  background: #c89b3c;
+  color: white;
+}
+
+/* GRID */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+/* IMAGE */
+.gallery-item {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.gallery-item:hover {
+  transform: scale(1.05);
+}
+/* =========================
+   MOBILE VIEW
+========================= */
+
+@media(max-width:768px){
+
+    html,
+    body{
+        overflow-x: hidden;
+    }
+
+    /* HERO */
+    .gallery-hero{
+        height: 220px;
+
+        text-align: center;
+
+        padding: 0 20px;
+    }
+
+    .gallery-hero h1{
+        font-size: 28px;
+
+        line-height: 1.3;
+    }
+
+    /* SECTION */
+    .gallery-page{
+        padding: 60px 20px;
+    }
+
+    /* FILTER BUTTONS */
+    .gallery-filter{
+        display: flex;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 10px;
+
+        margin-bottom: 30px;
+    }
+
+    .gallery-filter button{
+        padding: 10px 18px;
+
+        font-size: 14px;
+
+        border-radius: 30px;
+    }
+
+    /* GRID */
+    .gallery-grid{
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+    }
+
+    /* IMAGE */
+    .gallery-item{
+        width: 100%;
+
+        height: 240px;
+
+        border-radius: 15px;
+    }
+
+}
+  </style>
+   <style>
+          /* =========================
+   MOBILE MENU VIEW
+========================= */
+
+.menu-toggle{
+    display: none;
+    font-size: 28px;
+    color: #0b2a6f;
+    cursor: pointer;
+}
+
+@media(max-width:768px){
+
+    .header{
+        position: fixed;
+
+        top: 0;
+        left: 0;
+
+        width: 100%;
+
+        padding: 12px 18px;
+
+        background: white;
+
+        z-index: 99999;
+
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    /* LOGO */
+    .logo{
+        display: flex;
+        align-items: center;
+
+        gap: 8px;
+    }
+
+    .logo-img{
+        width: 42px;
+        height: 42px;
+    }
+
+    .logo span{
+        font-size: 18px;
+    }
+
+    /* CTA HIDE */
+    .cta-btn{
+        display: none !important;
+    }
+
+    /* MENU TOGGLE */
+    .menu-toggle{
+        display: flex;
+
+        align-items: center;
+        justify-content: center;
+
+        width: 40px;
+        height: 40px;
+
+        flex-shrink: 0;
+
+        font-size: 24px;
+
+        color: #0b2a6f;
+
+        cursor: pointer;
+    }
+
+    /* MENU */
+    .menu{
+        position: fixed;
+
+        top: 125px;
+        left: -100%;
+
+        width: 100%;
+
+        background: white;
+
+        display: flex;
+        flex-direction: column;
+
+        gap: 20px;
+
+        padding: 25px 20px;
+
+        transition: 0.4s ease;
+
+        z-index: 99998;
+    }
+
+    .menu.active{
+        left: 0;
+    }
+
+}
+        </style>
+</head>
+
+<body>
+
+<header class="header">
+  <div class="logo">
+    <img src="../Second/image/cropped_circle_image (2).png" class="logo-img">
+    <span>Siddhik Fabs</span>
+  </div>
+<div class="menu-toggle">
+    <i class="fas fa-bars"></i>
+    </div>
+  <div class="menu">
+                <a href="home.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="service.html">Service</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+  <a href="contact.html" class="cta-btn">For Queries</a>
+</header>
+
+<div class="gallery-hero">
+  <h1>Our Work Gallery</h1>
+</div>
+
+<div class="gallery-page">
+
+  
+  <div class="gallery-filter">
+    <button onclick="filterGallery('all')">All</button>
+    <button onclick="filterGallery('gate')">Gates</button>
+    <button onclick="filterGallery('glass')">Glass</button>
+    <button onclick="filterGallery('roof')">Roofing</button>
+    <button onclick="filterGallery('handrail')">Handrailing</button>
+  </div>
+
+
+  <div class="gallery-grid">
+
+    <img src="../Second/image/gate2.jpg" class="gallery-item gate">
+    <img src="../Second/image/gate4.jpg" class="gallery-item gate">
+    <img src="../Second/image/gate5.jpg" class="gallery-item gate">
+    <img src="../Second/image/gate6.jpg" class="gallery-item gate">
+    <img src="../Second/image/gate7.jpg" class="gallery-item gate">
+    <img src="../Second/image/gate8.jpg" class="gallery-item gate">
+    <img src="../Second/image/gate9.jpg" class="gallery-item gate">
+    <img src="../Second/image/gate10.jpg" class="gallery-item gate">
+    <img src="../Second/image/gate11.jpg" class="gallery-item gate">
+    <img src="../Second/image/gate12.jpg" class="gallery-item gate">
+    <img src="../Second/image/gate13.jpg" class="gallery-item gate">
+    <img src="../Second/image/gate14.jpg" class="gallery-item gate">
+    <img src="../Second/image/gate15.jpg" class="gallery-item gate">
+    <img src="../Second/image/gate16.jpg" class="gallery-item gate">
+    <img src="../Second/image/gate17.jpg" class="gallery-item gate">
+    <img src="../Second/image/gate18.jpg" class="gallery-item gate">
+    <img src="../Second/image/gate19.jpg" class="gallery-item gate">
+    <img src="../Second/image/gate20.jpg" class="gallery-item gate">
+    <img src="../Second/image/gate22.jpg" class="gallery-item gate">
+    <img src="../Second/image/gate23.jpg" class="gallery-item gate">
+    <img src="../Second/image/gate24.jpg" class="gallery-item gate">
+    <img src="../Second/image/gate25.jpg" class="gallery-item gate">
+
+
+
+
+    <img src="../Second/image/hand1.jpg" class="gallery-item handrail">
+    <img src="../Second/image/hand2.jpg" class="gallery-item handrail">
+    <img src="../Second/image/hand3.jpg" class="gallery-item handrail">
+    <img src="../Second/image/hand4.jpg" class="gallery-item handrail">
+    <img src="../Second/image/hand5.jpg" class="gallery-item handrail">
+    <img src="../Second/image/hand6.jpg" class="gallery-item handrail">
+    <img src="../Second/image/hand7.jpg" class="gallery-item handrail">
+    <img src="../Second/image/hand8.jpg" class="gallery-item handrail">
+    <img src="../Second/image/hand9.jpg" class="gallery-item handrail">
+    <img src="../Second/image/hand10.jpg" class="gallery-item handrail">
+    <img src="../Second/image/hand11.jpg" class="gallery-item handrail">
+    <img src="../Second/image/hand12.jpg" class="gallery-item handrail">
+    <img src="../Second/image/hand13.jpg" class="gallery-item handrail">
+    <img src="../Second/image/hand14.jpg" class="gallery-item handrail">
+    <img src="../Second/image/hand15.jpg" class="gallery-item handrail">
+    
+
+  
+    <img src="../Second/image/glass1.jpg" class="gallery-item glass">
+    <img src="../Second/image/glass2.jpg" class="gallery-item glass">
+    <img src="../Second/image/glass3.jpg" class="gallery-item glass">
+    <img src="../Second/image/glass4.jpg" class="gallery-item glass">
+    <img src="../Second/image/glass5.jpg" class="gallery-item glass">
+    <img src="../Second/image/glass6.jpg" class="gallery-item glass">
+    <img src="../Second/image/glass7.jpg" class="gallery-item glass">
+    <img src="../Second/image/glass8.jpg" class="gallery-item glass">
+    <img src="../Second/image/glass9.jpg" class="gallery-item glass">
+    <img src="../Second/image/glass10.jpg" class="gallery-item glass">
+    <img src="../Second/image/glass11.jpg" class="gallery-item glass">
+    <img src="../Second/image/glass12.jpg" class="gallery-item glass">
+    <img src="../Second/image/glass13.jpg" class="gallery-item glass">
+    <img src="../Second/image/glass14.jpg" class="gallery-item glass">
+    <img src="../Second/image/glass15.jpg" class="gallery-item glass">
+    <img src="../Second/image/glass16.jpg" class="gallery-item glass">
+    <img src="../Second/image/glass17.jpg" class="gallery-item glass">
+    <img src="../Second/image/glass18.jpg" class="gallery-item glass">
+    <img src="../Second/image/glass19.jpg" class="gallery-item glass">
+    
+    
+  </div>
+
+</div>
+
+
+<script>
+
+  const menuToggle = document.querySelector(".menu-toggle");
+const menu = document.querySelector(".menu");
+
+menuToggle.onclick = () => {
+    menu.classList.toggle("active");
+};
+
+
+
+function filterGallery(category) {
+  const items = document.querySelectorAll('.gallery-item');
+
+  items.forEach(item => {
+    if (category === 'all' || item.classList.contains(category)) {
+      item.style.display = 'block';
+    } else {
+      item.style.display = 'none';
+    }
+  });
+}
+
+/* LIGHTBOX */
+document.querySelectorAll('.gallery-item').forEach(img => {
+  img.onclick = () => {
+    const popup = document.createElement('div');
+    popup.style = `
+      position:fixed;top:0;left:0;width:100%;height:100%;
+      background:#000c;display:flex;align-items:center;justify-content:center;
+    `;
+    popup.innerHTML = `<img src="${img.src}" style="max-width:90%;border-radius:10px;">`;
+    popup.onclick = () => popup.remove();
+    document.body.appendChild(popup);
+  };
+});
+</script>
+
+<footer class="premium-footer">
+
+  <div class="footer-overlay"></div>
+
+  <div class="footer-container">
+
+    <!-- LEFT -->
+    <div class="footer-left">
+
+      <div class="footer-logo">
+        <img src="image/cropped_circle_image (2).png" alt="Siddhik Fabs">
+        <h2>Siddhik Fabs</h2>
+      </div>
+
+      <p>
+        Trusted experts in gate fabrication, glass & mirror installation,
+        stainless steel handrailing and roofing services in Pollachi.
+      </p>
+
+      <!-- SOCIAL -->
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+      </div>
+
+      <!-- BUTTON -->
+      <a href="#" class="footer-btn">
+        <i class="fas fa-arrow-up"></i> BACK TO TOP
+      </a>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="footer-right">
+
+      <!-- LINKS -->
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+
+        <a href="home.html">Home</a>
+        <a href="service.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+       <!-- SERVICES -->
+      <div class="footer-links">
+        <h4>Our Services</h4>
+
+        <a href="service.html">Gate Fabrication</a>
+        <a href="service.html">Glass Work</a>
+        <a href="service.html">Handrailing</a>
+        <a href="service.html">Roofing</a>
+      </div>
+
+      <!-- LEGAL -->
+      <div class="footer-links">
+        <h4>Legal</h4>
+
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms Of Service</a>
+        <a href="#">Support</a>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- BOTTOM -->
+  <div class="footer-bottom">
+    Copyright © 2026 Siddhik Fabs. All Rights Reserved.
+  </div>
+
+</footer>
+</body>
+</html>
